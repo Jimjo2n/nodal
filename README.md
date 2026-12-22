@@ -4,7 +4,7 @@
 
 # Your building model just learned to listen
 
-Nodal connects AI agents to Revit, AutoCAD and Navisworks through the real Autodesk APIs. You ask for a result. The agent sees the model, shows you the change and makes it when you agree.
+Nodal is an MCP server for construction, design and remodeling. It connects AI agents to Revit, AutoCAD and Navisworks through the real Autodesk APIs, so they can model, coordinate, check and document a live project. You ask for a result. The agent sees the model, shows you the change and makes it when you agree.
 
 > [!IMPORTANT]
 > **Nodal: Uno is on its way.** We are finishing the first official release, and it arrives in the coming days. Until then there is nothing to download, and earlier versions are no longer offered.
@@ -66,39 +66,62 @@ One document in. Levels, disciplines and sheets out, with every change shown bef
 
 ## Conduit
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/conduit.jpg"><img src="assets/motion/conduit.webp" width="1280" alt="Animation: a question leaves an AI chat through round rings named MCP, Nodal turns it into blocks, and they travel through square rings named API into Revit, AutoCAD and Navisworks"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/conduit.jpg"><img src="assets/motion/conduit.webp" width="1280" alt="Animation in five steps: a person asks an AI client to place the lights from the CAD plan and check for clashes. MCP carries the request to Nodal, Nodal prepares it, the AutoCAD API reads 24 blocks, the Revit API creates 24 fixtures, the Navisworks API runs the clash test, and MCP brings the answer back"></picture>
 
-### It speaks AI. It speaks building.
+### One request in. Three Autodesk programs at work.
 
-Three words explain what happens under the hood.
+An AI client such as Claude or ChatGPT cannot open a Revit model. Revit, for its part, does not understand a sentence. Nodal does the work between them, and it uses two different kinds of connection to do it.
 
-**API** is the service door of a program. Autodesk builds one into Revit, AutoCAD and Navisworks, so other software can ask for a wall, move a light or read a clash by its name, without touching the mouse.
+| | Connects | What travels through it |
+| --- | --- | --- |
+| **MCP** (Model Context Protocol) | The AI client with Nodal | Which tool to use and with what data, always in the same format, whichever AI you choose |
+| **API** (application programming interface) | Nodal with each Autodesk program | The real operation: create a fixture, read a block, run a clash test. Each program has its own API |
 
-**MCP** is the standard plug of the AI world. It stands for Model Context Protocol, and it lets an AI service use tools that live outside the chat.
+MCP knows nothing about ducts, levels or sheets. The APIs know everything about them, and nothing about what you meant. This is one request going all the way through:
 
-**Nodal** is the conduit between the two. It is an MCP server that runs on your own computer, takes what the AI asks for, turns it into the exact API calls and brings the answer back. One side speaks AI. The other side speaks building.
+1. **You ask.** *"Place the lights from the CAD plan and check for clashes."*
+2. **MCP carries the request.** The AI client picks a Nodal tool and sends the call to the Nodal server, which runs on your own computer.
+3. **Nodal plans and checks.** It finds the right program and document, turns the request into typed operations, prepares the preview and looks for conflicts with what others changed.
+4. **Each API does its part.** The AutoCAD API reads the blocks. The Revit API creates the fixtures in one transaction. The Navisworks API runs the clash test. Each call runs inside its own program, through an add-in and a local Windows pipe.
+5. **The answer comes back.** Nodal reads the model again, confirms what really changed and returns the result through MCP. You see it in your chat.
 
-Between your AI client and your programs, everything happens inside your computer, with no network port open. What the agent reads in order to answer you does reach the AI service you chose, like anything you write in its chat.
+### How it compares
 
-**Why this one?** Many connectors let an AI press buttons. These are fair questions to ask any of them:
+There are good MCP servers for Autodesk software already. This is where Nodal: Uno stands next to three of them:
 
-| Ask this | What Nodal answers |
-| --- | --- |
-| Can I see the change before it happens? | Yes, value by value. Afterwards, one Undo takes it all out |
-| What if a colleague touched the same element? | That change is held back instead of written over their work |
-| Does it cover the whole job? | Revit, AutoCAD and Navisworks, in one conversation and always on the same version |
-| Will it take over my screen? | Never. No simulated clicks |
-| What if a program freezes or the power goes out? | It finds out why, and continues from the last confirmed step |
-| Can several agents work at once? | Yes. Everything they write goes through one queue, in order |
-| Can I read the code? | Yes, all of it, from the Uno release on |
+| | [Autodesk Revit MCP](https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/ADSKMCP_RevitMcp_revit_mcp_server_html.html) | [mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | [AEC Pilot](https://www.aecpilot.com/revit-mcp-comparison) | **Nodal: Uno** |
+| --- | --- | --- | --- | --- |
+| **Programs** | Revit. AutoCAD and Civil 3D have a separate server | Revit | Nine Autodesk programs | Revit, AutoCAD and Navisworks |
+| **Revit versions** | 2027.2 and later | 2020 to 2026 | 2023 to 2027 | 2022 to 2027 |
+| **Changes to the model** | Parameters, move and rotate. More in its experimental set | Create, modify, delete, and C# code | 750+ read and write actions | 80 typed operations |
+| **Preview before writing** | Asks you to review, no preview tool listed | Not documented | Not documented | Value by value, with a conflict check |
+| **Undo** | Not documented | Not documented | Not documented | The whole change in one step, in each program |
+| **Source code** | Not published on its page | Public, MIT | Commercial product | Public with the release, PolyForm Strict |
+| **State** | Technical preview | Available | Available | Release in the coming days |
 
-**Open code, built to grow with you.**
+<sub>From the public documentation of each project, read on December 22, 2026. "Not documented" means that we did not find it there, not that it does not exist. If something is out of date, [write to us](#contact) and we will correct it.</sub>
 
-- **For companies.** Start with one person and one model, and take the same tool to a whole department. Your IT team can read every line before installing it, it adapts to the way you work without touching its code, and every agent works with its own name, permissions and record.
-- **For sales and commercial teams.** Nobody has to learn BIM to get an answer out of a model. Ask how many doors, which levels or what changed this week, and ask for the sheet or the table you need for the meeting.
-- **For architects who are short on time.** You know what the building should be. What is missing is the week it takes to model it. Hand over the CAD blocks, the PDF and your notes, review what comes back and spend the week designing.
+If you only need Revit 2027 and simple edits, Autodesk's own server may be all you need. If you need the widest list of programs, AEC Pilot covers more. Nodal is for the job that crosses programs and has to be right:
 
-`Good to know`&ensp;Reading the code, learning, research and personal projects are free. Use in the work of a company needs a commercial license, and so does changing or redistributing the code: see [License](#license).
+- **CAD to BIM.** AutoCAD blocks and PDF plans become placed, tagged Revit families.
+- **Coordination that explains itself.** Every discipline against every other in Navisworks, with phantom clashes set apart and real ones grouped by problem.
+- **Heights measured, not assumed.** Fixtures go to the real slab above them, ramps included.
+- **Work that survives a bad day.** Long jobs resume after a crash, and a blocked dialog is detected from outside the program.
+
+### Plus
+
+- **The source is open to read.** With the release, every line is public. Your IT team can audit what runs next to your models before installing it.
+- **Works with Autodesk Forma, formerly ACC.** Open a model hosted in Forma from Revit as you always do. Nodal recognizes it, works on it, saves it and synchronizes with the central model. Publishing a version stays in your hands.
+- **Nothing extra leaves your computer.** Nodal opens no network port and has no cloud service of its own. What the agent reads to answer you does reach the AI service you chose.
+
+### Who it is for
+
+- **Construction companies and contractors.** Coordination, quantities, sheets and quality checks across a whole department. Each agent works with its own name, permissions and record.
+- **Architecture, interior design and remodeling studios.** Hand over the existing CAD plans, the PDFs and your notes, and review a BIM model instead of drawing it from zero.
+- **MEP and electrical teams.** Fixtures, circuits, conduit and cable trays, checked against the structure before they reach the site.
+- **Sales and commercial teams.** Ask how many doors, which levels or what changed this week, and get the table for the meeting without learning BIM.
+
+`Good to know`&ensp;Reading the code, learning, research and personal projects are free. Use in the work of a company needs a commercial license, and so does changing or redistributing the code: see [License](#license) or [write to us](#contact).
 
 ## What your agent has at hand
 
@@ -182,7 +205,7 @@ When nothing on the map fits, the agent can still write C#, with a permission ti
 
 ### Every collision gets a verdict.
 
-A pipe inside its own insulation is a clash. So is a downlight set into its ceiling. A report that counts them all hides the duct that really cuts the beam.
+On a construction project, a pipe inside its own insulation counts as a clash. So is a downlight set into its ceiling. A report that counts them all hides the duct that really cuts the beam.
 
 Verdict compares every discipline with every other, then asks why each hit exists. The ones with an innocent explanation step aside with their reason written down. The rest are grouped by problem, because forty pipes against one beam is one conversation, not forty.
 
@@ -266,9 +289,9 @@ They do not need to know about each other. The model never sees them collide.
 
 ### Next stop: SketchUp.
 
-To everyone with a studio review on Monday: we see you.
+To every architecture and interior design student with a review on Monday: we see you.
 
-A lot of good buildings start in SketchUp, somewhere between the third coffee and the fourth. So that is where Nodal wants to go next, with architecture and interior design students in mind.
+A lot of good buildings start in SketchUp, somewhere between the third coffee and the fourth. So that is where Nodal wants to go next.
 
 Picture it. Say *"pull the walls up to three meters"* and up they go. Ask for three layouts of the same living room and compare them side by side. Change the sofa to orange. Change it back. Nobody has to know.
 
@@ -290,9 +313,17 @@ You bring the taste. Nodal brings the patience.
 | AutoCAD | 2022 to 2027 |
 | Navisworks Manage | 2024 to 2027 |
 
+## Contact
+
+Nodal is built by Jose Jimenez. Write directly to **[jimjo2n@gmail.com](mailto:jimjo2n@gmail.com)** for:
+
+- **Sponsorship** of the project.
+- **Joint development**, if you build tools for construction or design and want to do it together.
+- **Specific requests:** a workflow your company needs, a commercial license or a demonstration.
+
 ## License
 
-The source code will be published here with the release, under PolyForm Strict 1.0.0: anyone will be able to read it and use it for noncommercial purposes. Changing it, redistributing it or using it commercially will need a license from the maintainer. Until then, the text, the images and the logo in this repository are all rights reserved.
+The source code will be published here with the release, under PolyForm Strict 1.0.0: anyone will be able to read it and use it for noncommercial purposes. Changing it, redistributing it or using it commercially will need a license from the maintainer: [jimjo2n@gmail.com](mailto:jimjo2n@gmail.com). Until then, the text, the images and the logo in this repository are all rights reserved.
 
 Maintained by [Jose Jimenez](https://github.com/Jimjo2n).
 
