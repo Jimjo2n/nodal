@@ -11,6 +11,76 @@ Nodal is an MCP server for construction, design and remodeling. It connects AI a
 >
 > It is tested outside the Autodesk programs, and the checks inside them are still pending. The animations are illustrations, not screen recordings.
 
+## Atelier
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/atelier.jpg"><img src="assets/motion/atelier.webp" width="1280" alt="Animation: an architect, an engineer, a designer and a student each have a desk in front of the same building. One by one they add their part: the walls, the structure, the furniture and a garden on the roof"></picture>
+
+### Pull up a chair. This one was made for you.
+
+Nodal is for the people who turn an idea into a place: architects, engineers, interior designers, builders, and everyone still studying to become one.
+
+- **Architects and designers.** You decide how the space should feel. Your agent takes care of the walls, tags, schedules and sheets that keep you up at night.
+- **Engineers.** Fixtures, conduit, ducts and structure in the same conversation, with every clash explained before it reaches the site.
+- **Builders and remodelers.** Bring the old CAD plan, the PDF and the site notes. Leave with a model you can measure.
+- **Students.** This is your table too.
+
+#### A note for students
+
+If you study architecture, engineering, construction or design, **you have permission to make Nodal part of your workflow**, free of charge. Use it for your studio projects, your thesis and your portfolio. Explore it, push it, find where it breaks, and learn BIM by asking questions out loud.
+
+Does your project need something Nodal does not do yet? Write to me at **[jimjo2n@gmail.com](mailto:jimjo2n@gmail.com)** and tell me what you are working on. A small request is a perfectly good reason. I would love Nodal to help you graduate, and to still be the one you choose when the projects have your name on the door.
+
+`Good to know`&ensp;The student permission starts with the release and covers your studies, not paid work. See [License](#license).
+
+## Keystone
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/keystone.jpg"><img src="assets/motion/keystone.webp" width="1280" alt="Animation: in one conversation, the lines of an AutoCAD plan become a room in Revit, a copy goes to Navisworks, a duct hits a beam, the duct is lowered in Revit and checked again with zero clashes, and the model is saved to Forma"></picture>
+
+### One conversation. AutoCAD, Revit and Navisworks.
+
+Normally the plan lives in AutoCAD, the model in Revit and the clashes in Navisworks. The person in the middle exports, imports, writes down an ID, switches windows and looks for it again.
+
+With Nodal, that person asks once. The three programs answer in the same chat, to the same AI service, and each result feeds the next one:
+
+| You say | What happens |
+| --- | --- |
+| *"Build level 2 from this CAD plan"* | Reads the lines and blocks in **AutoCAD**, and creates walls and families in **Revit** |
+| *"Check it against the structure"* | Takes the model to **Navisworks**, runs the clash test and explains what it finds |
+| *"Fix the ones on level 2 and check again"* | Finds the same elements in **Revit**, shows you the correction, applies it and repeats the test in **Navisworks** |
+| *"Which block did this light come from?"* | Goes from the **Revit** fixture back to the block in **AutoCAD** |
+| *"Save it for the team"* | Synchronizes with the central model, also when it lives in **Autodesk Forma (ACC)** |
+
+Nothing is copied by hand between windows, and the element with a problem in Navisworks is the same one that gets corrected in Revit.
+
+### What it works with
+
+**Connected directly.** Nodal works inside these programs through their own APIs.
+
+| | |
+| --- | --- |
+| **Revit** 2022 to 2027 | Models, families, views, sheets, schedules, linked models |
+| **AutoCAD** 2022 to 2027 | Drawings, blocks, layers and layouts |
+| **Navisworks Manage** 2024 to 2027 | Federated models, clash tests, viewpoints and reports |
+| **Autodesk Forma, formerly ACC** and BIM 360 | Revit cloud models: you open them in Revit as always, and Nodal reads, changes, saves and synchronizes them. Publishing a version stays with you |
+
+**Reached through a file.** There is no direct connection here. Nodal reads or writes a standard format, and the other program does the rest.
+
+| If you use | It travels as | What you can do |
+| --- | --- | --- |
+| Civil 3D, AutoCAD Architecture, AutoCAD MEP or any program that saves DWG | DWG, DXF | Use the drawing as the base for the Revit model, and send views and sheets back |
+| Archicad, Tekla Structures, Allplan, Vectorworks | IFC | Bring their model into Revit or Navisworks to coordinate it, and give yours back |
+| Solibri, BIMcollab and other issue managers | BCF, IFC | Take the clashes from Navisworks to the tool where your team follows them up |
+| Laser scans, for remodeling and existing buildings | RCP, RCS | Link the point cloud in Revit and model on top of it |
+| Bluebeam Revu, Adobe Acrobat | PDF | Read the drawings you receive and deliver the sheets you produce |
+| Excel, Google Sheets, Power BI | CSV | Take schedules, quantities and clash lists to your tables and dashboards |
+| 3ds Max and other visualization tools | FBX | Take the 3D view to render |
+| Energy analysis tools | gbXML | Take the building to be analyzed |
+| Dropbox, OneDrive, SharePoint, Google Drive, Autodesk Desktop Connector | Any of the above | Export to a folder that your team already keeps in sync |
+
+And whatever already works on your Revit model, such as a render plug-in or your office template, finds the changes there, because Nodal edits the real model and not a copy.
+
+`Good to know`&ensp;The second table is about formats, not partnerships: we have not tested each of those programs one by one. What survives the trip depends on the format. NWC export needs Autodesk's free exporter. Is yours missing? [Ask](#contact).
+
 ## Instinct
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/instinct.jpg"><img src="assets/motion/instinct.webp" width="1280" alt="Animation: someone writes one sentence to their AI, and an orange node goes over eleven named blocks and lifts the three that the job needs"></picture>
@@ -96,7 +166,7 @@ There are good MCP servers for Autodesk software already. This is where Nodal: U
 | **Changes to the model** | Parameters, move and rotate. More in its experimental set | Create, modify, delete, and C# code | 750+ read and write actions | 80 typed operations |
 | **Preview before writing** | Asks you to review, no preview tool listed | Not documented | Not documented | Value by value, with a conflict check |
 | **Undo** | Not documented | Not documented | Not documented | The whole change in one step, in each program |
-| **Source code** | Not published on its page | Public, MIT | Commercial product | Public with the release, PolyForm Strict |
+| **Source code** | Not published on its page | Public, MIT | Commercial product | Source available with the release, PolyForm Strict |
 | **State** | Technical preview | Available | Available | Release in the coming days |
 
 <sub>From the public documentation of each project, read on December 22, 2026. "Not documented" means that we did not find it there, not that it does not exist. If something is out of date, [write to us](#contact) and we will correct it.</sub>
@@ -110,8 +180,8 @@ If you only need Revit 2027 and simple edits, Autodesk's own server may be all y
 
 ### Plus
 
-- **The source is open to read.** With the release, every line is public. Your IT team can audit what runs next to your models before installing it.
-- **Works with Autodesk Forma, formerly ACC.** Open a model hosted in Forma from Revit as you always do. Nodal recognizes it, works on it, saves it and synchronizes with the central model. Publishing a version stays in your hands.
+- **Source available.** With the release, every line of the code is public to read. Your IT team can audit what runs next to your models before installing it.
+- **Works with Autodesk Forma, formerly ACC.** Models in the cloud, the same as models on your server. [See everything it works with](#what-it-works-with).
 - **Nothing extra leaves your computer.** Nodal opens no network port and has no cloud service of its own. What the agent reads to answer you does reach the AI service you chose.
 
 ### Who it is for
@@ -119,6 +189,7 @@ If you only need Revit 2027 and simple edits, Autodesk's own server may be all y
 - **Construction companies and contractors.** Coordination, quantities, sheets and quality checks across a whole department. Each agent works with its own name, permissions and record.
 - **Architecture, interior design and remodeling studios.** Hand over the existing CAD plans, the PDFs and your notes, and review a BIM model instead of drawing it from zero.
 - **MEP and electrical teams.** Fixtures, circuits, conduit and cable trays, checked against the structure before they reach the site.
+- **Students of architecture, engineering, construction and design.** Free for your studies: see [the note for you](#a-note-for-students).
 - **Sales and commercial teams.** Ask how many doors, which levels or what changed this week, and get the table for the meeting without learning BIM.
 
 `Good to know`&ensp;Reading the code, learning, research and personal projects are free. Use in the work of a company needs a commercial license, and so does changing or redistributing the code: see [License](#license) or [write to us](#contact).
@@ -319,12 +390,17 @@ Nodal is built by Jose Jimenez. Write directly to **[jimjo2n@gmail.com](mailto:j
 
 - **Sponsorship** of the project.
 - **Joint development**, if you build tools for construction or design and want to do it together.
+- **Students** with a question, an idea or a request for a project.
 - **Specific requests:** a workflow your company needs, a commercial license or a demonstration.
 
 ## License
 
-The source code will be published here with the release, under PolyForm Strict 1.0.0: anyone will be able to read it and use it for noncommercial purposes. Changing it, redistributing it or using it commercially will need a license from the maintainer: [jimjo2n@gmail.com](mailto:jimjo2n@gmail.com). Until then, the text, the images and the logo in this repository are all rights reserved.
+Nodal will be **source available**: the code will be published here with the release, under PolyForm Strict 1.0.0, and anyone will be able to read it and use it for noncommercial purposes.
+
+**Students** of architecture, engineering, construction and design will also have permission to use it free of charge in their coursework, thesis and portfolio. Paid work and work for a company, internships included, are not part of that permission.
+
+ Changing it, redistributing it or using it commercially will need a license from the maintainer: [jimjo2n@gmail.com](mailto:jimjo2n@gmail.com). Until then, the text, the images and the logo in this repository are all rights reserved.
 
 Maintained by [Jose Jimenez](https://github.com/Jimjo2n).
 
-Autodesk, Revit, AutoCAD and Navisworks are trademarks of Autodesk, Inc. SketchUp is a trademark of Trimble Inc. Nodal is an independent project.
+Autodesk, Revit, AutoCAD and Navisworks are trademarks of Autodesk, Inc. SketchUp is a trademark of Trimble Inc. Other product names belong to their owners. Nodal is an independent project, not affiliated with any of them.
