@@ -2,9 +2,11 @@
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/hero.jpg"><img src="assets/motion/hero.webp" width="1280" alt="Nodal: Uno. AI agents that work inside the building model. Revit, AutoCAD and Navisworks"></picture>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/works-with-dark.svg"><img src="assets/brand/works-with.svg" width="760" alt="Works with Revit, AutoCAD, Navisworks and Autodesk Forma (ACC)"></picture></p>
+
 # Your building model just learned to listen
 
-Nodal is an MCP server for construction, design and remodeling. It connects AI agents to Revit, AutoCAD and Navisworks through the real Autodesk APIs, so they can model, coordinate, check and document a live project. You ask for a result. The agent sees the model, shows you the change and makes it when you agree.
+Nodal is an MCP server for construction, design and remodeling. It connects AI agents to Revit, AutoCAD and Navisworks through the real Autodesk APIs, so they can model, coordinate, check and document a live project, whether the model is on your server or in Autodesk Forma (ACC). You ask for a result. The agent sees the model, shows you the change and makes it when you agree.
 
 > [!IMPORTANT]
 > **Nodal: Uno is on its way.** We are finishing the first official release, and it arrives in the coming days. Until then there is nothing to download, and earlier versions are no longer offered.
@@ -61,7 +63,7 @@ Nothing is copied by hand between windows, and the element with a problem in Nav
 | **Revit** 2022 to 2027 | Models, families, views, sheets, schedules, linked models |
 | **AutoCAD** 2022 to 2027 | Drawings, blocks, layers and layouts |
 | **Navisworks Manage** 2024 to 2027 | Federated models, clash tests, viewpoints and reports |
-| **Autodesk Forma, formerly ACC** and BIM 360 | Revit cloud models: you open them in Revit as always, and Nodal reads, changes, saves and synchronizes them. Publishing a version stays with you |
+| **Autodesk Forma, formerly ACC** and BIM 360 | Revit cloud models, through Revit: read, change, save and synchronize. Publishing the version is in testing: see [Stratus](#stratus) |
 
 **Reached through a file.** There is no direct connection here. Nodal reads or writes a standard format, and the other program does the rest.
 
@@ -80,6 +82,28 @@ Nothing is copied by hand between windows, and the element with a problem in Nav
 And whatever already works on your Revit model, such as a render plug-in or your office template, finds the changes there, because Nodal edits the real model and not a copy.
 
 `Good to know`&ensp;The second table is about formats, not partnerships: we have not tested each of those programs one by one. What survives the trip depends on the format. NWC export needs Autodesk's free exporter. Is yours missing? [Ask](#contact).
+
+## Stratus
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/stratus.jpg"><img src="assets/motion/stratus.webp" width="1280" alt="Animation: a building model on a cloud named Forma (ACC) comes down to Revit, gets a new floor, goes back to the cloud and reaches the team, and a new version lands on the pile"></picture>
+
+### Your model lives in Forma. So does your agent's work.
+
+If your team keeps its Revit models in **Autodesk Forma**, the platform you may still call **ACC** or BIM 360, nothing changes about how you work. Open the cloud model in Revit as you do every morning. Nodal recognizes it by the project and the model it belongs to, not by a file name, so two models with the same title are never confused.
+
+| | In Nodal: Uno |
+| --- | --- |
+| **Read and change** a cloud model open in Revit, with the same preview and undo as any other | Included |
+| **Save and synchronize** with the central model, and release what you had borrowed | Included |
+| **Know where the work is:** saved, synchronized and published are reported apart, because they are three different things | Included |
+| **Deliver to a folder** that Autodesk Desktop Connector keeps in sync, such as the PDFs of a package | Included |
+| **Publish the version** (*Publish Latest*), from Revit or by asking your agent | In testing |
+
+**Your access is still your access.** To publish, you sign in with your own Autodesk account, on Autodesk's own page. Nodal never sees your password and cannot reach a folder that your account cannot reach.
+
+**A word for the administrator.** Some Forma accounts may need an administrator to approve Nodal once, in *Custom Integrations*. The same administrator can withdraw that approval at any time, and the source is there to be reviewed.
+
+`Good to know`&ensp;Publishing has not been completed on a real project yet, so it stays marked as in testing until it has. Opening, saving and synchronizing go through Revit itself and need no approval for Nodal.
 
 ## Instinct
 
@@ -181,7 +205,7 @@ If you only need Revit 2027 and simple edits, Autodesk's own server may be all y
 ### Plus
 
 - **Source available.** With the release, every line of the code is public to read. Your IT team can audit what runs next to your models before installing it.
-- **Works with Autodesk Forma, formerly ACC.** Models in the cloud, the same as models on your server. [See everything it works with](#what-it-works-with).
+- **Works with Autodesk Forma, formerly ACC.** Models in the cloud, the same as models on your server: see [Stratus](#stratus) and [everything it works with](#what-it-works-with).
 - **Nothing extra leaves your computer.** Nodal opens no network port and has no cloud service of its own. What the agent reads to answer you does reach the AI service you chose.
 
 ### Who it is for
@@ -403,4 +427,4 @@ Nodal will be **source available**: the code will be published here with the rel
 
 Maintained by [Jose Jimenez](https://github.com/Jimjo2n).
 
-Autodesk, Revit, AutoCAD and Navisworks are trademarks of Autodesk, Inc. SketchUp is a trademark of Trimble Inc. Other product names belong to their owners. Nodal is an independent project, not affiliated with any of them.
+Autodesk, Revit, AutoCAD, Navisworks, Forma and BIM 360 are trademarks of Autodesk, Inc. SketchUp is a trademark of Trimble Inc. Other product names belong to their owners. Nodal is an independent project, not affiliated with any of them.
