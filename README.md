@@ -179,28 +179,32 @@ MCP knows nothing about ducts, levels or sheets. The APIs know everything about 
 4. **Each API does its part.** The AutoCAD API reads the blocks. The Revit API creates the fixtures in one transaction. The Navisworks API runs the clash test. Each call runs inside its own program, through an add-in and a local Windows pipe.
 5. **The answer comes back.** Nodal reads the model again, confirms what really changed and returns the result through MCP. You see it in your chat.
 
-### How it compares
+### Why Nodal and not another one
 
-There are good MCP servers for Autodesk software already. This is where Nodal: Uno stands next to three of them:
+Other servers connect an AI to a program. **Nodal connects it to the whole job**, from the CAD plan to the coordinated model:
 
-| | [Autodesk Revit MCP](https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/ADSKMCP_RevitMcp_revit_mcp_server_html.html) | [mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | [AEC Pilot](https://www.aecpilot.com/revit-mcp-comparison) | **Nodal: Uno** |
-| --- | --- | --- | --- | --- |
-| **Programs** | Revit. AutoCAD and Civil 3D have a separate server | Revit | Nine Autodesk programs | Revit, AutoCAD and Navisworks |
-| **Revit versions** | 2027.2 and later | 2020 to 2026 | 2023 to 2027 | 2022 to 2027 |
-| **Changes to the model** | Parameters, move and rotate. More in its experimental set | Create, modify, delete, and C# code | 750+ read and write actions | 80 typed operations |
-| **Preview before writing** | Asks you to review, no preview tool listed | Not documented | Not documented | Value by value, with a conflict check |
-| **Undo** | Not documented | Not documented | Not documented | The whole change in one step, in each program |
-| **Source code** | Not published on its page | Public, MIT | Commercial product | Source available with the release, PolyForm Strict |
-| **State** | Technical preview | Available | Available | Release in the coming days |
+| | **Nodal: Uno** | [Autodesk Revit MCP](https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/revitmcp_tools.html) | [mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | [AEC Pilot](https://www.aecpilot.com/docs) |
+| --- | :---: | --- | --- | --- |
+| **One connection for Revit, AutoCAD and Navisworks** | ✅ | AutoCAD in a separate server, no Navisworks | Revit only | One server for each program |
+| **Every Revit from 2022 to 2027** | ✅ | 2027.2 and later | Up to 2026 | From 2023 |
+| **AutoCAD blocks become Revit families, and follow the drawing when it changes** | ✅ | Not listed | Not listed | Not listed |
+| **Seven disciplines compared in 21 pairs, ready to run** | ✅ | Not listed | Not listed | Tests you create and configure |
+| **Phantom clashes set apart, each with its reason** | ✅ | Not listed | Not listed | Not listed |
+| **Stops if someone changed the element after you saw the preview** | ✅ | Not listed | Not listed | Not listed |
+| **Resumes a long job after a crash** | ✅ | Not listed | Not listed | Not listed |
+| **Another agent can take over the work where it stopped** | ✅ | Not listed | Not listed | Not listed |
+| **AI changes kept by round and marked on the drawing with clouds** | ✅ | Not listed | Not listed | Not listed |
+| **Saves and synchronizes with the central model, also in Forma (ACC)** | ✅ | Not listed | Not listed | Not listed |
 
-<sub>From the public documentation of each project, read on December 22, 2026. "Not documented" means that we did not find it there, not that it does not exist. If something is out of date, [write to us](#contact) and we will correct it.</sub>
+<sub>Ten things we built Nodal around, looked up in the public documentation of each project on December 22, 2026. "Not listed" means that we did not find it there, not that it is impossible. Nodal: Uno describes the coming release. If something is out of date, [write to us](#contact) and we will correct it.</sub>
 
-If you only need Revit 2027 and simple edits, Autodesk's own server may be all you need. If you need the widest list of programs, AEC Pilot covers more. Nodal is for the job that crosses programs and has to be right:
+With the others you get a tool for each program, and you are still the one who carries the work between them. With Nodal, that part is done:
 
 - **CAD to BIM.** AutoCAD blocks and PDF plans become placed, tagged Revit families.
 - **Coordination that explains itself.** Every discipline against every other in Navisworks, with phantom clashes set apart and real ones grouped by problem.
 - **Heights measured, not assumed.** Fixtures go to the real slab above them, ramps included.
 - **Work that survives a bad day.** Long jobs resume after a crash, and a blocked dialog is detected from outside the program.
+- **Free while you study.** Students use the whole of Nodal at no cost. The student seat of AEC Pilot is [€99.50 a year](https://www.aecpilot.com/education).
 
 ### Plus
 
