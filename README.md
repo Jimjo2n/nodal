@@ -101,7 +101,7 @@ If your team keeps its Revit models in **Autodesk Forma**, the platform you may 
 
 **Your access is still your access.** To publish, you sign in with your own Autodesk account, on Autodesk's own page. Nodal never sees your password and cannot reach a folder that your account cannot reach.
 
-**A word for the administrator.** Some Forma accounts may need an administrator to approve Nodal once, in *Custom Integrations*. The same administrator can withdraw that approval at any time, and the source is there to be reviewed.
+**A word for the administrator.** Some Forma accounts may need an administrator to approve Nodal once, in *Custom Integrations*. The same administrator can withdraw that approval at any time, and the source will be public with the release, ready to be reviewed.
 
 `Good to know`&ensp;Publishing has not been completed on a real project yet, so it stays marked as in testing until it has. Opening, saving and synchronizing go through Revit itself and need no approval for Nodal.
 
