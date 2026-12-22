@@ -1,0 +1,299 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-motion-dark.svg"><img src="assets/brand/logo-motion.svg" width="340" alt="Nodal"></picture></p>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/hero.jpg"><img src="assets/motion/hero.webp" width="1280" alt="Nodal: Uno. AI agents that work inside the building model. Revit, AutoCAD and Navisworks"></picture>
+
+# Your building model just learned to listen
+
+Nodal connects AI agents to Revit, AutoCAD and Navisworks through the real Autodesk APIs. You ask for a result. The agent sees the model, shows you the change and makes it when you agree.
+
+> [!IMPORTANT]
+> **Nodal: Uno is on its way.** We are finishing the first official release, and it arrives in the coming days. Until then there is nothing to download, and earlier versions are no longer offered.
+>
+> It is tested outside the Autodesk programs, and the checks inside them are still pending. The animations are illustrations, not screen recordings.
+
+## Instinct
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/instinct.jpg"><img src="assets/motion/instinct.webp" width="1280" alt="Animation: someone writes one sentence to their AI, and an orange node goes over eleven named blocks and lifts the three that the job needs"></picture>
+
+### There is nothing to learn here.
+
+Eleven technologies follow. You do not need to remember a single one.
+
+Talk to the AI service you already use, the way you would brief a colleague. The agent decides which technology the job needs, when to use it and in what order. No commands to memorize, no menus to study, no manual to finish first.
+
+Your part is the one that needs a person: say what you want, look at the result and decide.
+
+`Good to know`&ensp;The rest of this page is for the curious. It explains what your agent has at hand, not what you have to do.
+
+## Masterplan
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/masterplan.jpg"><img src="assets/motion/masterplan.webp" width="1280" alt="Animation: a thick document full of loose notes and question marks opens into three levels, its lines become the walls, ducts, lights and equipment of a building, and one orange piece waits for an answer"></picture>
+
+### Hand it the messy brief.
+
+Real work rarely arrives as a clean list. It arrives as a long document with crossed-out notes, "same as last time", two paragraphs that contradict each other and a height that nobody ever wrote down.
+
+Give your agent all of it. It reads the PDF, Word and Excel files next to the live model, tells an instruction from a comment, and turns the rest into concrete actions: what to do, where, in what order and how to check it. When something is missing, it looks in the model and in the drawings first. When the answer is in neither, it asks you, and keeps going with everything else.
+
+This is what that looks like with a brief nobody would call finished:
+
+| What the document says | What your agent makes of it |
+| --- | --- |
+| *"Lights on 4 same as 3, but mind the ramp"* | Reads the layout of level 3, prepares it on level 4 and measures the real slab above every fixture |
+| *"Panels per the attached PDF (old version?)"* | Compares the two drawings, points out what changed and places the panels from the current one |
+| *"Fix whatever hits the beams"* | Compares ducts and pipes against the structure, groups the real collisions by problem and prepares a correction for you to review |
+| *"Tag everything, no repeats"* | Tags what has no tag, and lists the repeated ones and the ones left behind |
+| *"Sheets like the last package"* | Reads how the last sheets were made and prepares the new ones with the same title block and numbering |
+| *"Lobby height: TBC"* | Finds it in no document and no model. Leaves that piece out and asks you |
+
+One document in. Levels, disciplines and sheets out, with every change shown before it is real.
+
+`Good to know`&ensp;The brief is a written example, not a recorded job. The reading and the judgment come from the AI service you choose. Nodal gives it the eyes, the tools and the brakes.
+
+## Ensemble
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/ensemble.jpg"><img src="assets/motion/ensemble.webp" width="1280" alt="Animation: a message on a phone reaches a coordinator, which splits the job into six cards. A builder raises dozens of blocks at once and the finished sheets land in a shared folder"></picture>
+
+### One plans. One builds. You guide it from anywhere.
+
+**Bring the AI you already use.** Nodal works best today with Claude and Claude Code, and with ChatGPT and Codex. Native support for more services, including AI that runs on your own computer, is planned. Until then, any client that speaks MCP over stdio can try to connect.
+
+**For a big job, use two agents.** One coordinates: it reads the brief, splits the work, keeps the order and checks the results. The other brings the muscle: it does the hundreds of changes. In our own projects, the best results so far came from ChatGPT as the coordinator and Claude Code as the builder.
+
+**And your desk can be anywhere.** Claude Code and Codex can both be driven from your phone while they work on your computer ([Claude](https://code.claude.com/docs/en/remote-control), [Codex](https://learn.chatgpt.com/docs/remote-connections.md)). Send one line from the site, such as *"fix the tags on level 3 and export the sheets to the shared folder"*, and the PDFs go to a folder you share or keep in sync with your cloud service.
+
+`Good to know`&ensp;The computer has to stay on, awake and connected, with the model open. The changes go through the same preview and the same queue as if you were sitting in front of it.
+
+## Conduit
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/conduit.jpg"><img src="assets/motion/conduit.webp" width="1280" alt="Animation: a question leaves an AI chat through round rings named MCP, Nodal turns it into blocks, and they travel through square rings named API into Revit, AutoCAD and Navisworks"></picture>
+
+### It speaks AI. It speaks building.
+
+Three words explain what happens under the hood.
+
+**API** is the service door of a program. Autodesk builds one into Revit, AutoCAD and Navisworks, so other software can ask for a wall, move a light or read a clash by its name, without touching the mouse.
+
+**MCP** is the standard plug of the AI world. It stands for Model Context Protocol, and it lets an AI service use tools that live outside the chat.
+
+**Nodal** is the conduit between the two. It is an MCP server that runs on your own computer, takes what the AI asks for, turns it into the exact API calls and brings the answer back. One side speaks AI. The other side speaks building.
+
+Between your AI client and your programs, everything happens inside your computer, with no network port open. What the agent reads in order to answer you does reach the AI service you chose, like anything you write in its chat.
+
+**Why this one?** Many connectors let an AI press buttons. These are fair questions to ask any of them:
+
+| Ask this | What Nodal answers |
+| --- | --- |
+| Can I see the change before it happens? | Yes, value by value. Afterwards, one Undo takes it all out |
+| What if a colleague touched the same element? | That change is held back instead of written over their work |
+| Does it cover the whole job? | Revit, AutoCAD and Navisworks, in one conversation and always on the same version |
+| Will it take over my screen? | Never. No simulated clicks |
+| What if a program freezes or the power goes out? | It finds out why, and continues from the last confirmed step |
+| Can several agents work at once? | Yes. Everything they write goes through one queue, in order |
+| Can I read the code? | Yes, all of it, from the Uno release on |
+
+**Open code, built to grow with you.**
+
+- **For companies.** Start with one person and one model, and take the same tool to a whole department. Your IT team can read every line before installing it, it adapts to the way you work without touching its code, and every agent works with its own name, permissions and record.
+- **For sales and commercial teams.** Nobody has to learn BIM to get an answer out of a model. Ask how many doors, which levels or what changed this week, and ask for the sheet or the table you need for the meeting.
+- **For architects who are short on time.** You know what the building should be. What is missing is the week it takes to model it. Hand over the CAD blocks, the PDF and your notes, review what comes back and spend the week designing.
+
+`Good to know`&ensp;Reading the code, learning, research and personal projects are free. Use in the work of a company needs a commercial license, and so does changing or redistributing the code: see [License](#license).
+
+## What your agent has at hand
+
+Each one has a name, a problem it solves and a clear reason why it works.
+
+[Zenith](#zenith) · [Azimuth](#azimuth) · [Prelude](#prelude) · [Power Engine](#power-engine) · [Idiom](#idiom) · [Verdict](#verdict) · [Origami](#origami) · [Flashback](#flashback) · [Momentum](#momentum) · [Nightwatch](#nightwatch) · [Relay](#relay)
+
+## Zenith
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/zenith.jpg"><img src="assets/motion/zenith.webp" width="1280" alt="Animation: a row of light fixtures at one wrong height is measured against a sloped slab, and each one moves up to the concrete above it"></picture>
+
+### Every light finds its ceiling.
+
+A ceiling on a drawing is a number. A ceiling in a real building is a ramp, a beam, a drop, a slab that changes halfway across the garage. Give every light the same height and some will hang in the air while others disappear into the concrete.
+
+Zenith measures the building the way a laser level would, thousands of times over. It turns the structure into small flat pieces, sorts them into nested boxes, and sends straight lines up from the body of every fixture. If a line misses a box, everything inside is skipped. What is left is checked four pieces at a time. Each light then stops at the concrete that is actually above it, slope included.
+
+If the measurements disagree, Nodal says so. A height is never invented.
+
+`The numbers`&ensp;1,442 fixtures checked one by one through Revit would take about 65,000 API calls. Zenith reads the geometry once, in slices of up to 250 ms, and does the rest outside the Revit thread.
+
+## Azimuth
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/azimuth.jpg"><img src="assets/motion/azimuth.webp" width="1280" alt="Animation: a PDF plan floats over a floor, three grid anchors pull it into place, and walls and lights rise from it"></picture>
+
+### A PDF that knows where it is.
+
+A PDF is ink on a page. It has no north, no origin and no idea that it describes a building. So people measure, scale and trace by eye.
+
+Azimuth looks for something both worlds share: the grids. It finds grid A in the drawing and grid A in the model, and does the same with the rest. Then it works out the one move, turn and scale that makes them all agree. Every anchor gets its own error, the ones that do not fit are thrown out, and the scale is checked again against the title block.
+
+After that, a symbol on paper is a coordinate in the model.
+
+`The numbers`&ensp;72 items from three PDFs landed within ±0.02 ft in the recorded tests.
+
+## Prelude
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/prelude.jpg"><img src="assets/motion/prelude.webp" width="1280" alt="Animation: proposed ducts and lights appear in a room as small orange cells, a scan checks them and makes them solid, one conflict is held back, and one undo removes everything"></picture>
+
+### See the change before you accept it.
+
+Letting an AI write in a live model takes trust. Trust should not be a leap.
+
+With Prelude, the agent never writes first. It describes the change, and Nodal prepares a preview of everything that would be created, moved or deleted, value by value. Before anything becomes real, it looks at the model again. If somebody touched one of those elements in the meantime, that change is held back instead of written over their work.
+
+You accept, and the whole change enters as one step. One Undo takes it all out.
+
+`The numbers`&ensp;80 typed operations, a conflict check before writing and a hold queue for review.
+
+## Power Engine
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/engine.jpg"><img src="assets/motion/engine.webp" width="1280" alt="Animation: three transparent cylinders named C#, Rust and Python receive loose blocks and compress them while a line of finished blocks keeps moving in front"></picture>
+
+### Three languages. One logical engine.
+
+Revit does its work on a single thread. Ask it to compare twenty thousand segments and the window turns white.
+
+Power Engine moves the heavy work out of the way. C# takes the short jobs, Rust takes the big geometry and Python reads the documents. Nodal measures them on your own computer and learns who wins at each size, because the fastest one for ten elements is not the fastest for ten thousand.
+
+Revit only gets the part that only Revit can do.
+
+`The numbers`&ensp;Rust against C#: 11.3× on 20,000 segment contacts, 8.1× on nearest neighbor and 0.85× on a simple transform, so that one stays in C#. Measured on a 4-core Linux machine.
+
+## Idiom
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/idiom.jpg"><img src="assets/motion/idiom.webp" width="1280" alt="Animation: a typed sentence sends a wave across eighty tiles, a few light up, and one rises"></picture>
+
+### Say it your way. It knows the native one.
+
+Most agents answer a request by writing a script. A new script each time, with new mistakes each time.
+
+Idiom takes your sentence, in English or Spanish, and looks for the operation that already does it. Think of a map of everything Nodal can do, where your words are the address. The map lives on your computer. There is no second model listening and no remote service involved.
+
+When nothing on the map fits, the agent can still write C#, with a permission tied to that agent, that document and that exact code.
+
+`The numbers`&ensp;One tool, `nodal`, in front of 80 typed operations.
+
+## Verdict
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/verdict.jpg"><img src="assets/motion/verdict.webp" width="1280" alt="Animation: a scan crosses beams, ducts and pipes, real collisions stay marked and are joined into two issues, and phantom ones move aside"></picture>
+
+### Every collision gets a verdict.
+
+A pipe inside its own insulation is a clash. So is a downlight set into its ceiling. A report that counts them all hides the duct that really cuts the beam.
+
+Verdict compares every discipline with every other, then asks why each hit exists. The ones with an innocent explanation step aside with their reason written down. The rest are grouped by problem, because forty pipes against one beam is one conversation, not forty.
+
+When you accept a clash, the decision is tied to the geometry. Move the duct, and the question comes back.
+
+`The numbers`&ensp;7 disciplines, 21 pairs and 7 internal checks. Reports in BCF, HTML, CSV and JSON.
+
+## Origami
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/origami.jpg"><img src="assets/motion/origami.webp" width="1280" alt="Animation: line symbols on a drawing sheet unfold and close into solid objects"></picture>
+
+### Flat drawings, folded into families.
+
+In AutoCAD, a panel is four lines and a name. In Revit it is an object with sides, a type and a place in a schedule. Between the two there is usually a person redrawing.
+
+Mark the blocks in AutoCAD and Origami carries them over. It keeps the visible shape of the block as the symbol, keeps its insertion point, and builds the Revit family around them. You see the result, with its printed size, before anything is created.
+
+DXF and DWG files can also be read with AutoCAD closed.
+
+`Good to know`&ensp;Works with dynamic blocks in the state you see them.
+
+## Flashback
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/flashback.jpg"><img src="assets/motion/flashback.webp" width="1280" alt="Animation: a stack of floors where one slides out at a time, each with an orange revision cloud around what changed in that round"></picture>
+
+### What did it change three requests ago?
+
+"What did the agent change?" is a fair question. Answering it by comparing two models by eye is not a fair answer.
+
+Flashback remembers the work in rounds. When the agent goes quiet for 90 seconds, the round closes. Pick any of the last ones and revision clouds appear around exactly what was touched in it, drawn in the model, where you are already looking.
+
+It stores names and places, not copies of your model, so it stays light.
+
+`The numbers`&ensp;Up to 30 rounds back and 300 clouds per view. In the ribbon it is called Paint changes.
+
+## Momentum
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/momentum.jpg"><img src="assets/motion/momentum.webp" width="1280" alt="Animation: a field of one thousand blocks rises, the lights go out at 480, and it continues from 481 until 990 are confirmed and 10 are listed as reverted"></picture>
+
+### The power went out at 480. It resumed at 481.
+
+Long jobs stop for small reasons: a crash, an update, a closed laptop. The worst part comes after, when nobody knows which half got done.
+
+Momentum cuts the job into small units and writes down each one before and after it happens. When the computer comes back, Nodal compares its notes with the model. What is confirmed stays, what is missing continues, and what is uncertain is shown to you instead of guessed.
+
+Nothing twice. Nothing lost in silence.
+
+`The numbers`&ensp;Recorded simulation, outside Revit, with 1,000 units: 990 confirmed and 10 reverted, each one listed.
+
+## Nightwatch
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/nightwatch.jpg"><img src="assets/motion/nightwatch.webp" width="1280" alt="Animation: a light passes over three program windows, finds a dialog blocking Revit, resolves it, and Revit works again"></picture>
+
+### It stays awake when a program gets stuck.
+
+One forgotten dialog can stop an agent for an entire night. From inside, Revit is frozen and cannot even say why.
+
+Nightwatch looks from another process. It can tell a busy program from a blocked one, and it can read which dialog is in the way. If you already have a rule for that dialog, it is answered through the Autodesk API. If you do not, the agent gets the reason and stops waiting in the dark.
+
+No simulated clicks. No taking over your screen.
+
+`Good to know`&ensp;Covers Revit, AutoCAD and Navisworks.
+
+## Relay
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/relay.jpg"><img src="assets/motion/relay.webp" width="1280" alt="Animation: one node builds half of a floor plan and leaves a work order, and a second node picks it up and finishes the plan"></picture>
+
+### Agents change. The work continues.
+
+Conversations run out. When a new agent takes over, it normally receives a wall of text, or nothing.
+
+Relay hands over a work order: the goal, the steps, the decisions and what is still open. Not the whole chat, just what a good colleague would leave on your desk. Several agents can also work at the same time, because everything they write goes through one queue, in order.
+
+They do not need to know about each other. The model never sees them collide.
+
+`The numbers`&ensp;The compact profile exposes 10 tools instead of 21, which leaves more room for the work.
+
+## Moodboard
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/moodboard.jpg"><img src="assets/motion/moodboard.webp" width="1280" alt="Animation: a floor plan drawn by hand is pulled up into a living room, furniture drops in, and a sofa tries on two colors from a sample board"></picture>
+
+### Next stop: SketchUp.
+
+To everyone with a studio review on Monday: we see you.
+
+A lot of good buildings start in SketchUp, somewhere between the third coffee and the fourth. So that is where Nodal wants to go next, with architecture and interior design students in mind.
+
+Picture it. Say *"pull the walls up to three meters"* and up they go. Ask for three layouts of the same living room and compare them side by side. Change the sofa to orange. Change it back. Nobody has to know.
+
+You bring the taste. Nodal brings the patience.
+
+`Good to know`&ensp;SketchUp is planned and is not part of Nodal: Uno. There is no date yet, and when there is one, you will read it here first.
+
+## Get Nodal
+
+**There is no public download right now.** The official release of Nodal: Uno arrives in the coming days. This is how it will go:
+
+1. Close Revit, AutoCAD and Navisworks, and run the installer. The three programs always get the same version.
+2. Connect your agent. Setup registers Nodal in Codex and Claude, and any client that speaks MCP over stdio can use it.
+3. Open a test model and ask for something small, such as *"how many light fixtures are on this level?"*
+
+| Program | Versions |
+| --- | --- |
+| Revit | 2022 to 2027 |
+| AutoCAD | 2022 to 2027 |
+| Navisworks Manage | 2024 to 2027 |
+
+## License
+
+The source code will be published here with the release, under PolyForm Strict 1.0.0: anyone will be able to read it and use it for noncommercial purposes. Changing it, redistributing it or using it commercially will need a license from the maintainer. Until then, the text, the images and the logo in this repository are all rights reserved.
+
+Maintained by [Jose Jimenez](https://github.com/Jimjo2n).
+
+Autodesk, Revit, AutoCAD and Navisworks are trademarks of Autodesk, Inc. SketchUp is a trademark of Trimble Inc. Nodal is an independent project.
