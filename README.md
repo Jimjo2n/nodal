@@ -1,15 +1,15 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-motion-dark.svg"><img src="assets/brand/logo-motion.svg" width="340" alt="Nodal"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-motion-dark.svg"><img src="assets/brand/logo-motion.svg" width="392" alt="Nodal™"></picture></p>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/hero.jpg"><img src="assets/motion/hero.webp" width="1280" alt="Nodal: Uno. AI agents that work inside the building model. Revit, AutoCAD and Navisworks"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/hero.jpg"><img src="assets/motion/hero.webp" width="1280" alt="Nodal™: Uno. AI agents that work inside the building model. Revit, AutoCAD and Navisworks"></picture>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/works-with-dark.svg"><img src="assets/brand/works-with.svg" width="760" alt="Works with Revit, AutoCAD, Navisworks and Autodesk Forma (ACC)"></picture></p>
 
 # Your building model just learned to listen
 
-Nodal is an MCP server for construction, design and remodeling. It connects AI agents to Revit, AutoCAD and Navisworks through the real Autodesk APIs, so they can model, coordinate, check and document a live project, whether the model is on your server or in Autodesk Forma (ACC). You ask for a result. The agent sees the model, shows you the change and makes it when you agree.
+Nodal™ is an MCP server for construction, design and remodeling. It connects AI agents to Revit, AutoCAD and Navisworks through the real Autodesk APIs, so they can model, coordinate, check and document a live project, whether the model is on your server or in Autodesk Forma (ACC). You ask for a result. The agent sees the model, shows you the change and makes it when you agree.
 
 > [!IMPORTANT]
-> **Nodal: Uno is on its way.** We are finishing the first official release, and it arrives in the coming days. Until then there is nothing to download, and earlier versions are no longer offered.
+> **Nodal™: Uno is on its way.** We are finishing the first official release, and it arrives in the coming days. Until then there is nothing to download, and earlier versions are no longer offered.
 >
 > It is tested outside the Autodesk programs, and the checks inside them are still pending. The animations are illustrations, not screen recordings.
 
@@ -19,7 +19,7 @@ Nodal is an MCP server for construction, design and remodeling. It connects AI a
 
 ### Pull up a chair. This one was made for you.
 
-Nodal is for the people who turn an idea into a place: architects, engineers, interior designers, builders, and everyone still studying to become one.
+Nodal™ is for the people who turn an idea into a place: architects, engineers, interior designers, builders, and everyone still studying to become one.
 
 - **Architects and designers.** You decide how the space should feel. Your agent takes care of the walls, tags, schedules and sheets that keep you up at night.
 - **Engineers.** Fixtures, conduit, ducts and structure in the same conversation, with every clash explained before it reaches the site.
@@ -28,9 +28,9 @@ Nodal is for the people who turn an idea into a place: architects, engineers, in
 
 #### A note for students
 
-If you study architecture, engineering, construction or design, **you have permission to make Nodal part of your workflow**, free of charge. Use it for your studio projects, your thesis and your portfolio. Explore it, push it, find where it breaks, and learn BIM by asking questions out loud.
+If you study architecture, engineering, construction or design, **you have permission to make Nodal™ part of your workflow**, free of charge. Use it for your studio projects, your thesis and your portfolio. Explore it, push it, find where it breaks, and learn BIM by asking questions out loud.
 
-Does your project need something Nodal does not do yet? Write to me at **[jimjo2n@gmail.com](mailto:jimjo2n@gmail.com)** and tell me what you are working on. A small request is a perfectly good reason. I would love Nodal to help you graduate, and to still be the one you choose when the projects have your name on the door.
+Does your project need something Nodal™ does not do yet? Write to me at **[jimjo2n@gmail.com](mailto:jimjo2n@gmail.com)** and tell me what you are working on. A small request is a perfectly good reason. I would love Nodal™ to help you graduate, and to still be the one you choose when the projects have your name on the door.
 
 `Good to know`&ensp;The student permission starts with the release and covers your studies, not paid work. See [License](#license).
 
@@ -42,7 +42,7 @@ Does your project need something Nodal does not do yet? Write to me at **[jimjo2
 
 Normally the plan lives in AutoCAD, the model in Revit and the clashes in Navisworks. The person in the middle exports, imports, writes down an ID, switches windows and looks for it again.
 
-With Nodal, that person asks once. The three programs answer in the same chat, to the same AI service, and each result feeds the next one:
+With Nodal™, that person asks once. The three programs answer in the same chat, to the same AI service, and each result feeds the next one:
 
 | You say | What happens |
 | --- | --- |
@@ -56,7 +56,7 @@ Nothing is copied by hand between windows, and the element with a problem in Nav
 
 ### What it works with
 
-**Connected directly.** Nodal works inside these programs through their own APIs.
+**Connected directly.** Nodal™ works inside these programs through their own APIs.
 
 | | |
 | --- | --- |
@@ -65,7 +65,7 @@ Nothing is copied by hand between windows, and the element with a problem in Nav
 | **Navisworks Manage** 2024 to 2027 | Federated models, clash tests, viewpoints and reports |
 | **Autodesk Forma, formerly ACC** and BIM 360 | Revit cloud models, through Revit: read, change, save and synchronize. Publishing the version is in testing: see [Stratus](#stratus) |
 
-**Reached through a file.** There is no direct connection here. Nodal reads or writes a standard format, and the other program does the rest.
+**Reached through a file.** There is no direct connection here. Nodal™ reads or writes a standard format, and the other program does the rest.
 
 | If you use | It travels as | What you can do |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ Nothing is copied by hand between windows, and the element with a problem in Nav
 | Energy analysis tools | gbXML | Take the building to be analyzed |
 | Dropbox, OneDrive, SharePoint, Google Drive, Autodesk Desktop Connector | Any of the above | Export to a folder that your team already keeps in sync |
 
-And whatever already works on your Revit model, such as a render plug-in or your office template, finds the changes there, because Nodal edits the real model and not a copy.
+And whatever already works on your Revit model, such as a render plug-in or your office template, finds the changes there, because Nodal™ edits the real model and not a copy.
 
 `Good to know`&ensp;The second table is about formats, not partnerships: we have not tested each of those programs one by one. What survives the trip depends on the format. NWC export needs Autodesk's free exporter. Is yours missing? [Ask](#contact).
 
@@ -89,9 +89,9 @@ And whatever already works on your Revit model, such as a render plug-in or your
 
 ### Your model lives in Forma. So does your agent's work.
 
-If your team keeps its Revit models in **Autodesk Forma**, the platform you may still call **ACC** or BIM 360, nothing changes about how you work. Open the cloud model in Revit as you do every morning. Nodal recognizes it by the project and the model it belongs to, not by a file name, so two models with the same title are never confused.
+If your team keeps its Revit models in **Autodesk Forma**, the platform you may still call **ACC** or BIM 360, nothing changes about how you work. Open the cloud model in Revit as you do every morning. Nodal™ recognizes it by the project and the model it belongs to, not by a file name, so two models with the same title are never confused.
 
-| | In Nodal: Uno |
+| | In Nodal™: Uno |
 | --- | --- |
 | **Read and change** a cloud model open in Revit, with the same preview and undo as any other | Included |
 | **Save and synchronize** with the central model, and release what you had borrowed | Included |
@@ -99,11 +99,11 @@ If your team keeps its Revit models in **Autodesk Forma**, the platform you may 
 | **Deliver to a folder** that Autodesk Desktop Connector keeps in sync, such as the PDFs of a package | Included |
 | **Publish the version** (*Publish Latest*), from Revit or by asking your agent | In testing |
 
-**Your access is still your access.** To publish, you sign in with your own Autodesk account, on Autodesk's own page. Nodal never sees your password and cannot reach a folder that your account cannot reach.
+**Your access is still your access.** To publish, you sign in with your own Autodesk account, on Autodesk's own page. Nodal™ never sees your password and cannot reach a folder that your account cannot reach.
 
-**A word for the administrator.** Some Forma accounts may need an administrator to approve Nodal once, in *Custom Integrations*. The same administrator can withdraw that approval at any time, and the source will be public with the release, ready to be reviewed.
+**A word for the administrator.** Some Forma accounts may need an administrator to approve Nodal™ once, in *Custom Integrations*. The same administrator can withdraw that approval at any time, and the source will be public with the release, ready to be reviewed.
 
-`Good to know`&ensp;Publishing has not been completed on a real project yet, so it stays marked as in testing until it has. Opening, saving and synchronizing go through Revit itself and need no approval for Nodal.
+`Good to know`&ensp;Publishing has not been completed on a real project yet, so it stays marked as in testing until it has. Opening, saving and synchronizing go through Revit itself and need no approval for Nodal™.
 
 ## Instinct
 
@@ -142,7 +142,7 @@ This is what that looks like with a brief nobody would call finished:
 
 One document in. Levels, disciplines and sheets out, with every change shown before it is real.
 
-`Good to know`&ensp;The brief is a written example, not a recorded job. The reading and the judgment come from the AI service you choose. Nodal gives it the eyes, the tools and the brakes.
+`Good to know`&ensp;The brief is a written example, not a recorded job. The reading and the judgment come from the AI service you choose. Nodal™ gives it the eyes, the tools and the brakes.
 
 ## Ensemble
 
@@ -150,7 +150,7 @@ One document in. Levels, disciplines and sheets out, with every change shown bef
 
 ### One plans. One builds. You guide it from anywhere.
 
-**Bring the AI you already use.** Nodal works best today with Claude and Claude Code, and with ChatGPT and Codex. Native support for more services, including AI that runs on your own computer, is planned. Until then, any client that speaks MCP over stdio can try to connect.
+**Bring the AI you already use.** Nodal™ works best today with Claude and Claude Code, and with ChatGPT and Codex. Native support for more services, including AI that runs on your own computer, is planned. Until then, any client that speaks MCP over stdio can try to connect.
 
 **For a big job, use two agents.** One coordinates: it reads the brief, splits the work, keeps the order and checks the results. The other brings the muscle: it does the hundreds of changes. In our own projects, the best results so far came from ChatGPT as the coordinator and Claude Code as the builder.
 
@@ -160,30 +160,30 @@ One document in. Levels, disciplines and sheets out, with every change shown bef
 
 ## Conduit
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/conduit.jpg"><img src="assets/motion/conduit.webp" width="1280" alt="Animation in five steps: a person asks an AI client to place the lights from the CAD plan and check for clashes. MCP carries the request to Nodal, Nodal prepares it, the AutoCAD API reads 24 blocks, the Revit API creates 24 fixtures, the Navisworks API runs the clash test, and MCP brings the answer back"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/conduit.jpg"><img src="assets/motion/conduit.webp" width="1280" alt="Animation in five steps: a person asks an AI client to place the lights from the CAD plan and check for clashes. MCP carries the request to Nodal™, Nodal™ prepares it, the AutoCAD API reads 24 blocks, the Revit API creates 24 fixtures, the Navisworks API runs the clash test, and MCP brings the answer back"></picture>
 
 ### One request in. Three Autodesk programs at work.
 
-An AI client such as Claude or ChatGPT cannot open a Revit model. Revit, for its part, does not understand a sentence. Nodal does the work between them, and it uses two different kinds of connection to do it.
+An AI client such as Claude or ChatGPT cannot open a Revit model. Revit, for its part, does not understand a sentence. Nodal™ does the work between them, and it uses two different kinds of connection to do it.
 
 | | Connects | What travels through it |
 | --- | --- | --- |
-| **MCP** (Model Context Protocol) | The AI client with Nodal | Which tool to use and with what data, always in the same format, whichever AI you choose |
-| **API** (application programming interface) | Nodal with each Autodesk program | The real operation: create a fixture, read a block, run a clash test. Each program has its own API |
+| **MCP** (Model Context Protocol) | The AI client with Nodal™ | Which tool to use and with what data, always in the same format, whichever AI you choose |
+| **API** (application programming interface) | Nodal™ with each Autodesk program | The real operation: create a fixture, read a block, run a clash test. Each program has its own API |
 
 MCP knows nothing about ducts, levels or sheets. The APIs know everything about them, and nothing about what you meant. This is one request going all the way through:
 
 1. **You ask.** *"Place the lights from the CAD plan and check for clashes."*
-2. **MCP carries the request.** The AI client picks a Nodal tool and sends the call to the Nodal server, which runs on your own computer.
-3. **Nodal plans and checks.** It finds the right program and document, turns the request into typed operations, prepares the preview and looks for conflicts with what others changed.
+2. **MCP carries the request.** The AI client picks a Nodal™ tool and sends the call to the Nodal™ server, which runs on your own computer.
+3. **Nodal™ plans and checks.** It finds the right program and document, turns the request into typed operations, prepares the preview and looks for conflicts with what others changed.
 4. **Each API does its part.** The AutoCAD API reads the blocks. The Revit API creates the fixtures in one transaction. The Navisworks API runs the clash test. Each call runs inside its own program, through an add-in and a local Windows pipe.
-5. **The answer comes back.** Nodal reads the model again, confirms what really changed and returns the result through MCP. You see it in your chat.
+5. **The answer comes back.** Nodal™ reads the model again, confirms what really changed and returns the result through MCP. You see it in your chat.
 
-### Why Nodal and not another one
+### Why Nodal™ and not another one
 
-Other servers connect an AI to a program. **Nodal connects it to the whole job**, from the CAD plan to the coordinated model:
+Other servers connect an AI to a program. **Nodal™ connects it to the whole job**, from the CAD plan to the coordinated model:
 
-| | **Nodal: Uno** | [Autodesk Revit MCP](https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/revitmcp_tools.html) | [mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | [AEC Pilot](https://www.aecpilot.com/docs) |
+| | **Nodal™: Uno** | [Autodesk Revit MCP](https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/revitmcp_tools.html) | [mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | [AEC Pilot](https://www.aecpilot.com/docs) |
 | --- | :---: | --- | --- | --- |
 | **One connection for Revit, AutoCAD and Navisworks** | ✅ | AutoCAD in a separate server, no Navisworks | Revit only | One server for each program |
 | **Every Revit from 2022 to 2027** | ✅ | 2027.2 and later | Up to 2026 | From 2023 |
@@ -196,21 +196,21 @@ Other servers connect an AI to a program. **Nodal connects it to the whole job**
 | **AI changes kept by round and marked on the drawing with clouds** | ✅ | Not listed | Not listed | Not listed |
 | **Saves and synchronizes with the central model, also in Forma (ACC)** | ✅ | Not listed | Not listed | Not listed |
 
-<sub>Ten things we built Nodal around, looked up in the public documentation of each project on December 22, 2026. "Not listed" means that we did not find it there, not that it is impossible. Nodal: Uno describes the coming release. If something is out of date, [write to us](#contact) and we will correct it.</sub>
+<sub>Ten things we built Nodal™ around, looked up in the public documentation of each project on December 22, 2026. "Not listed" means that we did not find it there, not that it is impossible. Nodal™: Uno describes the coming release. If something is out of date, [write to us](#contact) and we will correct it.</sub>
 
-With the others you get a tool for each program, and you are still the one who carries the work between them. With Nodal, that part is done:
+With the others you get a tool for each program, and you are still the one who carries the work between them. With Nodal™, that part is done:
 
 - **CAD to BIM.** AutoCAD blocks and PDF plans become placed, tagged Revit families.
 - **Coordination that explains itself.** Every discipline against every other in Navisworks, with phantom clashes set apart and real ones grouped by problem.
 - **Heights measured, not assumed.** Fixtures go to the real slab above them, ramps included.
 - **Work that survives a bad day.** Long jobs resume after a crash, and a blocked dialog is detected from outside the program.
-- **Free while you study.** Students use the whole of Nodal at no cost. The student seat of AEC Pilot is [€99.50 a year](https://www.aecpilot.com/education).
+- **Free while you study.** Students use the whole of Nodal™ at no cost. The student seat of AEC Pilot is [€99.50 a year](https://www.aecpilot.com/education).
 
 ### Plus
 
 - **Source available.** With the release, every line of the code is public to read. Your IT team can audit what runs next to your models before installing it.
 - **Works with Autodesk Forma, formerly ACC.** Models in the cloud, the same as models on your server: see [Stratus](#stratus) and [everything it works with](#what-it-works-with).
-- **Nothing extra leaves your computer.** Nodal opens no network port and has no cloud service of its own. What the agent reads to answer you does reach the AI service you chose.
+- **Nothing extra leaves your computer.** Nodal™ opens no network port and has no cloud service of its own. What the agent reads to answer you does reach the AI service you chose.
 
 ### Who it is for
 
@@ -238,7 +238,7 @@ A ceiling on a drawing is a number. A ceiling in a real building is a ramp, a be
 
 Zenith measures the building the way a laser level would, thousands of times over. It turns the structure into small flat pieces, sorts them into nested boxes, and sends straight lines up from the body of every fixture. If a line misses a box, everything inside is skipped. What is left is checked four pieces at a time. Each light then stops at the concrete that is actually above it, slope included.
 
-If the measurements disagree, Nodal says so. A height is never invented.
+If the measurements disagree, Nodal™ says so. A height is never invented.
 
 `The numbers`&ensp;1,442 fixtures checked one by one through Revit would take about 65,000 API calls. Zenith reads the geometry once, in slices of up to 250 ms, and does the rest outside the Revit thread.
 
@@ -264,7 +264,7 @@ After that, a symbol on paper is a coordinate in the model.
 
 Letting an AI write in a live model takes trust. Trust should not be a leap.
 
-With Prelude, the agent never writes first. It describes the change, and Nodal prepares a preview of everything that would be created, moved or deleted, value by value. Before anything becomes real, it looks at the model again. If somebody touched one of those elements in the meantime, that change is held back instead of written over their work.
+With Prelude, the agent never writes first. It describes the change, and Nodal™ prepares a preview of everything that would be created, moved or deleted, value by value. Before anything becomes real, it looks at the model again. If somebody touched one of those elements in the meantime, that change is held back instead of written over their work.
 
 You accept, and the whole change enters as one step. One Undo takes it all out.
 
@@ -278,7 +278,7 @@ You accept, and the whole change enters as one step. One Undo takes it all out.
 
 Revit does its work on a single thread. Ask it to compare twenty thousand segments and the window turns white.
 
-Power Engine moves the heavy work out of the way. C# takes the short jobs, Rust takes the big geometry and Python reads the documents. Nodal measures them on your own computer and learns who wins at each size, because the fastest one for ten elements is not the fastest for ten thousand.
+Power Engine moves the heavy work out of the way. C# takes the short jobs, Rust takes the big geometry and Python reads the documents. Nodal™ measures them on your own computer and learns who wins at each size, because the fastest one for ten elements is not the fastest for ten thousand.
 
 Revit only gets the part that only Revit can do.
 
@@ -292,7 +292,7 @@ Revit only gets the part that only Revit can do.
 
 Most agents answer a request by writing a script. A new script each time, with new mistakes each time.
 
-Idiom takes your sentence, in English or Spanish, and looks for the operation that already does it. Think of a map of everything Nodal can do, where your words are the address. The map lives on your computer. There is no second model listening and no remote service involved.
+Idiom takes your sentence, in English or Spanish, and looks for the operation that already does it. Think of a map of everything Nodal™ can do, where your words are the address. The map lives on your computer. There is no second model listening and no remote service involved.
 
 When nothing on the map fits, the agent can still write C#, with a permission tied to that agent, that document and that exact code.
 
@@ -348,7 +348,7 @@ It stores names and places, not copies of your model, so it stays light.
 
 Long jobs stop for small reasons: a crash, an update, a closed laptop. The worst part comes after, when nobody knows which half got done.
 
-Momentum cuts the job into small units and writes down each one before and after it happens. When the computer comes back, Nodal compares its notes with the model. What is confirmed stays, what is missing continues, and what is uncertain is shown to you instead of guessed.
+Momentum cuts the job into small units and writes down each one before and after it happens. When the computer comes back, Nodal™ compares its notes with the model. What is confirmed stays, what is missing continues, and what is uncertain is shown to you instead of guessed.
 
 Nothing twice. Nothing lost in silence.
 
@@ -390,20 +390,20 @@ They do not need to know about each other. The model never sees them collide.
 
 To every architecture and interior design student with a review on Monday: we see you.
 
-A lot of good buildings start in SketchUp, somewhere between the third coffee and the fourth. So that is where Nodal wants to go next.
+A lot of good buildings start in SketchUp, somewhere between the third coffee and the fourth. So that is where Nodal™ wants to go next.
 
 Picture it. Say *"pull the walls up to three meters"* and up they go. Ask for three layouts of the same living room and compare them side by side. Change the sofa to orange. Change it back. Nobody has to know.
 
-You bring the taste. Nodal brings the patience.
+You bring the taste. Nodal™ brings the patience.
 
-`Good to know`&ensp;SketchUp is planned and is not part of Nodal: Uno. There is no date yet, and when there is one, you will read it here first.
+`Good to know`&ensp;SketchUp is planned and is not part of Nodal™: Uno. There is no date yet, and when there is one, you will read it here first.
 
-## Get Nodal
+## Get Nodal™
 
-**There is no public download right now.** The official release of Nodal: Uno arrives in the coming days. This is how it will go:
+**There is no public download right now.** The official release of Nodal™: Uno arrives in the coming days. This is how it will go:
 
 1. Close Revit, AutoCAD and Navisworks, and run the installer. The three programs always get the same version.
-2. Connect your agent. Setup registers Nodal in Codex and Claude, and any client that speaks MCP over stdio can use it.
+2. Connect your agent. Setup registers Nodal™ in Codex and Claude, and any client that speaks MCP over stdio can use it.
 3. Open a test model and ask for something small, such as *"how many light fixtures are on this level?"*
 
 | Program | Versions |
@@ -414,7 +414,7 @@ You bring the taste. Nodal brings the patience.
 
 ## Contact
 
-Nodal is built by Jose Jimenez. Write directly to **[jimjo2n@gmail.com](mailto:jimjo2n@gmail.com)** for:
+Nodal™ is built by Jose Jimenez. Write directly to **[jimjo2n@gmail.com](mailto:jimjo2n@gmail.com)** for:
 
 - **Sponsorship** of the project.
 - **Joint development**, if you build tools for construction or design and want to do it together.
@@ -431,4 +431,4 @@ Nodal will be **source available**: the code will be published here with the rel
 
 Maintained by [Jose Jimenez](https://github.com/Jimjo2n).
 
-Autodesk, Revit, AutoCAD, Navisworks, Forma and BIM 360 are trademarks of Autodesk, Inc. SketchUp is a trademark of Trimble Inc. Other product names belong to their owners. Nodal is an independent project, not affiliated with any of them.
+Autodesk, Revit, AutoCAD, Navisworks, Forma and BIM 360 are trademarks of Autodesk, Inc. SketchUp is a trademark of Trimble Inc. Other product names belong to their owners. Nodal™ is an independent project, not affiliated with any of them.
